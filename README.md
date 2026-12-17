@@ -1,39 +1,10 @@
-## Webpage Portfolio
+# heyrafa.com
 
-My personal portfolio webpage, build on reactjs.
+Personal website of Rafa Garrido: a static, bilingual (ES/EN) page.
 
-![](screenshot.png)
+- `index.html`: the whole page (HTML, CSS and a small script)
+- `img/`: photo, avatar and link-preview image
 
-## Demo
+Every push to `master` publishes the site to the `gh-pages` branch through `.github/workflows/deploy.yml`.
 
-[www.heyrafa.com](heyrafa.com) (deployed with CI/CD)
-
-# How to use
-
-Install dependencies
-
-```
-npm install
-```
-
-Run project on port 3000
-
-```
-npm start
-```
-
-Build project
-
-```
-npm run build
-```
-
-Deploy app on github pages
-
-```
-npm run deploy
-```
-
-# Required
-
-- Docker > 20.10.7
+The previous React version of the site lives in the `react-legacy` branch.
